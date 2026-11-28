@@ -1,0 +1,15 @@
+title: "RACG-Ground: Ring-Adaptive Confidence Gating for LiDAR Ground Segmentation"
+venue: RA-L
+year: 2026
+authors: []
+abstract: RACG-Ground greedily merges fixed-width radial bins into adaptive
+  polar cells to better accommodate the range-dependent sparsity of LiDAR point
+  clouds.
+tags:
+  - cplusplus
+  - ground-segmentation
+  - lidar
+  - lidar-ground-segmentation
+  - pcl
+repo: https://github.com/ShiYuqiProject/RACG-Ground
+date_added: 2026-11-28
