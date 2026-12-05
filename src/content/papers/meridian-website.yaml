@@ -1,0 +1,10 @@
+title: Meridian
+venue: RA-L
+year: 2026
+authors: []
+abstract: Successful robot automation requires accurate global localization to
+  support repeatability, task planning, goal specification, and safe operation.
+tags: []
+repo: https://github.com/mit-acl/meridian_website
+arxiv: https://arxiv.org/abs/2606.06312
+date_added: 2026-12-05
