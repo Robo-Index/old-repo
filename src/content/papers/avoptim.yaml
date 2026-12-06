@@ -1,0 +1,17 @@
+title: Refining Ground Truth Poses in Autonomous Driving Datasets via Neural
+  Rendering (AVoptim / MOISST++)
+venue: RA-L
+year: 2026
+authors: []
+abstract: 'Project page for AVoptim / MOISST++ (IEEE RA-L 2026): "Refining
+  Ground Truth Poses in Autonomous Driving Datasets via Neural Rendering".'
+tags:
+  - 3d-gaussian-splatting
+  - autonomous-driving
+  - avoptim
+  - benchmark
+  - camera-lidar-calibration
+repo: https://github.com/qherau/AVoptim
+arxiv: https://arxiv.org/abs/2504.15776
+project_page: https://qherau.github.io/AVoptim/
+date_added: 2026-12-06

@@ -1,0 +1,17 @@
+title: "MOISST: Multimodal Optimization of Implicit Scene for SpatioTemporal
+  Calibration"
+venue: RA-L
+year: 2026
+authors: []
+abstract: 'Project page for MOISST (IROS 2023): "Multimodal Optimization of
+  Implicit Scene for SpatioTemporal Calibration".'
+tags:
+  - autonomous-driving
+  - calibration
+  - camera-lidar-calibration
+  - iros
+  - kitti-360
+repo: https://github.com/qherau/MOISST
+arxiv: https://arxiv.org/abs/2303.03056
+project_page: https://qherau.github.io/MOISST/
+date_added: 2026-12-06
