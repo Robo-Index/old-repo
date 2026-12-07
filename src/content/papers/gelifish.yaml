@@ -1,0 +1,15 @@
+title: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation
+venue: RA-L
+year: 2026
+authors: []
+abstract: Recursive LiDAR Keypoint Estimation with Ground and Moving Object
+  Segmentation, submitted @ IEEE IV'27
+tags:
+  - ground-segmentation
+  - keypoint-detection
+  - keypoint-estimation
+  - learning-free
+  - lidar
+repo: https://github.com/LTU-RAI/GeLiFiSH
+arxiv: https://arxiv.org/abs/2611.30402
+date_added: 2026-12-07
