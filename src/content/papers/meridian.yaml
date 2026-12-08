@@ -1,0 +1,13 @@
+title: "Meridian: Metric-Semantic Primitive Matching for Cross-View
+  Geo-Localization Beyond Urban Environments"
+venue: RA-L
+year: 2026
+authors: []
+abstract: "[RA-L 2026] Meridian is package for localizing a ground robot from
+  aerial ortho-imagery, providing meter-level pose estimates without any initial
+  pose information or environmental fine-tuning."
+tags: []
+repo: https://github.com/mit-acl/meridian
+arxiv: https://arxiv.org/abs/2606.06312
+project_page: http://acl.mit.edu/meridian/
+date_added: 2026-12-08

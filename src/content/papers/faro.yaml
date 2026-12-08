@@ -1,0 +1,11 @@
+title: "FARO: Feasibility-Aware Robot Motion Optimization"
+venue: RA-L
+year: 2026
+authors: []
+abstract: "Research code for FARO: Feasibility-Aware Robot Motion Optimization,
+  with examples and evaluation tools."
+tags: []
+repo: https://github.com/Atarilab/faro
+arxiv: https://arxiv.org/abs/2607.18362
+project_page: https://atarilab.github.io/faro.io/
+date_added: 2026-12-08

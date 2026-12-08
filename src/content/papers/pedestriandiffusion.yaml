@@ -1,0 +1,15 @@
+title: PedestrianDiffusion
+venue: RA-L
+year: 2020
+authors: []
+abstract: "Diffusion-based pedestrian inertial navigation: spectral
+  noise-conditioned dense inertial motion estimation (IEEE IoT-J 2026)."
+tags:
+  - diffusion-models
+  - imu
+  - inertial-navigation
+  - pedestrian-dead-reckoning
+  - pytorch-lightning
+repo: https://github.com/jacklu333333/PedestrianDiffusion
+arxiv: https://arxiv.org/abs/1809.07491
+date_added: 2026-12-08

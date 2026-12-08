@@ -1,0 +1,18 @@
+title: "A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR
+  Restoration"
+venue: RA-L
+year: 2026
+authors: []
+abstract: Adverse weather degrades LiDAR measurements nonuniformly, leaving
+  distant regions and missing-return locations weakly constrained by the
+  corrupted observation.
+tags:
+  - autonomous-driving
+  - flow-matching
+  - generative-models
+  - inverse-problems
+  - lidar-point-clouds
+repo: https://github.com/bonjour-npy/A2CFlow
+arxiv: https://arxiv.org/abs/2612.10841
+project_page: https://arxiv.org/abs/2612.10841
+date_added: 2026-12-08
