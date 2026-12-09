@@ -1,0 +1,13 @@
+title: The Mini Wheelbot
+venue: RA-L
+year: 2026
+authors: []
+abstract: The Mini Wheelbot is a balancing, reaction wheel unicycle robot
+  designed as a testbed for learning-based control.
+tags:
+  - control
+  - icra2025
+  - learning-control
+repo: https://github.com/wheelbot/Mini-Wheelbot
+arxiv: https://arxiv.org/abs/2502.04582
+date_added: 2026-12-09
