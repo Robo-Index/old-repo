@@ -1,0 +1,17 @@
+title: Point-Line to Map Regresssion for Camera Relocalization
+venue: RA-L
+year: 2024
+authors: []
+abstract: "[IROS 2024] Representing 3D sparse map points and lines for camera
+  relocalization; [IROS 2025] Improved 3D Point-Line Mapping Regression for
+  Camera Relocalization"
+tags:
+  - camera-relocalization
+  - lightweight
+  - point-line
+  - scene-coordinate-regression
+  - visual-localization
+repo: https://github.com/ais-lab/pl2map
+arxiv: https://arxiv.org/abs/2402.18011
+project_page: https://thpjp.github.io/pl2map/
+date_added: 2026-12-11

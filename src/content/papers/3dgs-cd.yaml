@@ -1,0 +1,14 @@
+title: 3DGS-CD
+venue: RA-L
+year: 2025
+authors: []
+abstract: 3DGS-based change detection for physical object rearrangement
+tags:
+  - 3d-change-detection
+  - 3dgs
+  - change-detection
+  - efficientsam
+  - gaussian-splatting
+repo: https://github.com/520xyxyzq/3DGS-CD
+arxiv: https://arxiv.org/abs/2411.03706
+date_added: 2026-12-11
