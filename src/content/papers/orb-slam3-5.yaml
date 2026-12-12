@@ -1,0 +1,17 @@
+title: ORB-SLAM3
+venue: RA-L
+year: 2025
+authors: []
+abstract: Modified and extended ORB-SLAM3 framework with ROS2 support,
+  KITTI/ROS2 bag dataset tools, RealSense integration, trajectory evaluation,
+  and custom monocular SLAM pipelines for autonomous driving and robotics
+  research.
+tags:
+  - computer-vision
+  - orbslam3
+  - slam
+  - visual-odometry
+  - visual-slam
+repo: https://github.com/thippeswammy/ORB_SLAM3
+arxiv: https://arxiv.org/abs/2007.11898
+date_added: 2026-12-12
