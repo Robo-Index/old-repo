@@ -1,0 +1,18 @@
+title: Bio-inspired cognitive navigation for robots
+venue: RA-L
+year: 2026
+authors: []
+abstract: Animals navigate unfamiliar environments for hours on minimal energy,
+  yet current robotic navigation systems — whether model-based or data-driven —
+  struggle to generalize, operate within tight energy budgets or respond rapidly
+  enough to changing conditions.
+tags:
+  - bio-inspired
+  - cognitive-maps
+  - neuromorphic-computing
+  - review-article
+  - robot-navigation
+repo: https://github.com/bruz-z/bio-inspired-cognitive-navigation-for-robots
+arxiv: https://arxiv.org/abs/1803.00653
+project_page: https://bruz-z.github.io/bio-inspired-cognitive-navigation-for-robots/
+date_added: 2026-12-15
