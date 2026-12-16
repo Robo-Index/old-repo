@@ -1,0 +1,15 @@
+title: "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically
+  Degenerate Road Tunnels"
+venue: RA-L
+year: 2027
+authors: []
+abstract: "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and
+  Geometrically Degenerate Road Tunnels"
+tags:
+  - autonomous-driving
+  - lidar-inertial-odometry
+  - slam
+  - tunnel
+repo: https://github.com/yandanshu/AA-LIO
+arxiv: https://arxiv.org/abs/2604.14421
+date_added: 2026-12-16
