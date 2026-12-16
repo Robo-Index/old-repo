@@ -1,0 +1,17 @@
+title: "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF
+  Correction after Loop Closure"
+venue: RA-L
+year: 2026
+authors: []
+abstract: "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF
+  Correction after Loop Closure (RA-L 2026)"
+tags:
+  - 3d-reconstruction
+  - dense-mapping
+  - lidar
+  - loop-closure
+  - rgbd
+repo: https://github.com/giltchcity/WarpVox
+arxiv: https://arxiv.org/abs/2612.16897
+project_page: https://arxiv.org/abs/2612.16897
+date_added: 2026-12-16
