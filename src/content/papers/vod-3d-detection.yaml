@@ -1,0 +1,16 @@
+title: Camera, 4D Radar and LiDAR 3D Object Detection on View-of-Delft
+venue: RA-L
+year: 2026
+authors: []
+abstract: "3D object detection on the View-of-Delft dataset with MMDetection3D:
+  PointPillars (LiDAR and 4D radar), BEVDet (camera) and LXL (camera–radar
+  fusion), with ready-to-run configs, official VoD scores and inference speed."
+tags:
+  - 3d-object-detection
+  - 4d-radar
+  - autonomous-driving
+  - bevdet
+  - bird-eye-view
+repo: https://github.com/MalazTamim/vod-3d-detection
+arxiv: https://arxiv.org/abs/1812.05784
+date_added: 2026-12-17
