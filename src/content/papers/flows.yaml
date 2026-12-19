@@ -1,0 +1,10 @@
+title: "compile the CUDA operators: 8.0 = A100, 8.9 = RTX 4090"
+venue: RA-L
+year: 2026
+authors: []
+abstract: "[RA-L26/ICRA27] FlowS: One-Step Motion Prediction via Local Transport
+  Conditioning"
+tags: []
+repo: https://github.com/leandro-svg/FlowS
+arxiv: https://arxiv.org/abs/2604.26065
+date_added: 2026-12-19
