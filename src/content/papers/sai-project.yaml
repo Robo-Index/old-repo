@@ -1,0 +1,14 @@
+title: Cooperative Semantic Object Search with Decentralized MARL
+venue: RA-L
+year: 2024
+authors: []
+abstract: Drones that look for things together.
+tags:
+  - drones
+  - exploration
+  - multi-agent
+  - reinforcement-learning
+  - semantic
+repo: https://github.com/MashaUP/SAI_Project
+arxiv: https://arxiv.org/abs/2502.20217
+date_added: 2026-12-24

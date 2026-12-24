@@ -1,0 +1,10 @@
+title: Floorist
+venue: RA-L
+year: 2026
+authors: []
+abstract: Predicting unseen walls from occupancy grids by learning from floor plans
+tags: []
+repo: https://github.com/lericson/floorist
+arxiv: https://arxiv.org/abs/2406.09160
+project_page: https://lericson.se/floorist/
+date_added: 2026-12-24

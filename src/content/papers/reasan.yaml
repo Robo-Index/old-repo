@@ -1,0 +1,12 @@
+title: "REASAN: Learning Reactive Safe Navigation for Legged Robots"
+venue: RA-L
+year: 2026
+authors: []
+abstract: Fully modularized learning framework for legged reactive navigation
+tags:
+  - legged-robots
+  - reinforcement-learning
+repo: https://github.com/ASIG-X/REASAN
+arxiv: https://arxiv.org/abs/2512.09537
+project_page: https://asig-x.github.io/reasan_web
+date_added: 2026-12-24
