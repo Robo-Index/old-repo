@@ -1,0 +1,10 @@
+title: OR
+venue: RA-L
+year: 2023
+authors: []
+abstract: lidar_situational_graphs building against a g2o without SuiteSparse
+  (fork of snt-arg/lidar_situational_graphs)
+tags: []
+repo: https://github.com/idesign0/id_lidar_situational_graphs
+arxiv: https://arxiv.org/abs/2212.11770
+date_added: 2026-12-27

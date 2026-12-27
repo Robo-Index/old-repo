@@ -1,0 +1,11 @@
+title: once per time step, 500 Hz
+venue: RA-L
+year: 2026
+authors: []
+abstract: "AttenNKF: Attention-Based Neural-Augmented Kalman Filter for Legged
+  Robot State Estimation (RA-L 2026)"
+tags: []
+repo: https://github.com/seokju-lee/attennkf-estimator
+arxiv: https://arxiv.org/abs/2601.18569
+project_page: https://seokju-lee.github.io/attennkf/
+date_added: 2026-12-27
