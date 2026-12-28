@@ -1,0 +1,13 @@
+title: SEVI
+venue: RA-L
+year: 2026
+authors: []
+abstract: "SEVI: Safe Evidential Real-World Reinforcement Learning (IEEE RA-L 2026)"
+tags:
+  - robot-manipulation
+  - safe-reinforcement-learning
+  - uncertainty-estimation
+repo: https://github.com/shaekhShithil/SEVI
+arxiv: https://arxiv.org/abs/2610.31829
+project_page: https://sevi-safe.github.io
+date_added: 2026-12-28
