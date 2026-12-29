@@ -1,0 +1,14 @@
+title: VLM_survey
+venue: RA-L
+year: 2023
+authors: []
+abstract: Collection of AWESOME vision-language models for vision tasks
+tags:
+  - clip
+  - computer-vision
+  - knowledge-distillation
+  - multi-modal-model
+  - survey
+repo: https://github.com/jingyi0000/VLM_survey
+arxiv: https://arxiv.org/abs/2304.00685
+date_added: 2026-12-29
