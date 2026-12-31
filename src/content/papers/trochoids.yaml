@@ -1,0 +1,15 @@
+title: Trochoids
+venue: RA-L
+year: 2024
+authors: []
+abstract: Time-optimal paths in steady wind for vehicles with a minimum turn radius
+tags:
+  - dubins
+  - motion-planning
+  - path-planning
+  - trochoid
+  - uav
+repo: https://github.com/BYU-FROST-Lab/trochoids
+arxiv: https://arxiv.org/abs/2306.11845
+project_page: https://frostlab.byu.edu/trochoids/
+date_added: 2026-12-31

@@ -1,0 +1,17 @@
+title: Time-Optimal Path Planning in a Constant Wind for Uncrewed Aerial
+  Vehicles using Dubins Set Classification
+venue: RA-L
+year: 2023
+authors: []
+abstract: Time-optimal path planning for UAVs in wind using trochoids and Dubins
+  set classification.
+tags:
+  - dubins
+  - dubins-path
+  - path-planning
+  - trochoids
+  - uavs
+repo: https://github.com/castacks/trochoids
+arxiv: https://arxiv.org/abs/2306.11845
+project_page: https://arxiv.org/abs/2306.11845
+date_added: 2026-12-31

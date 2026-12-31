@@ -1,0 +1,11 @@
+title: image (B, 3, H, W) uint8 RGB; points (B, N, 3) radar returns as (u, v,
+  camera-Z in m);
+venue: RA-L
+year: 2022
+authors: []
+abstract: "Official implementation of VeroDepth: From Feature Fusion to
+  Multi-Scale Belief Verification for Radar–Camera Depth Estimation"
+tags: []
+repo: https://github.com/YanzhangRen/VeroDepth
+arxiv: https://arxiv.org/abs/2612.45033
+date_added: 2026-12-31
